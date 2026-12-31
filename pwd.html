@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SiKochi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="isi.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-name">SiKochi</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#home">Beranda</a>
+        <a href="#produk">Menu Cookies</a>
+        <a href="#pesan" class="btn-nav">Pesan Sekarang</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge"> Your Daily Dose of Delight</span>
+        <h1>
+          Kue Kering Renyah, Lembut di Dalam, Bikin <span>Mood</span> Naik!
+        </h1>
+        <p class="hero-desc">
+          Selamat datang di <strong>SiKochi</strong> - Life's too short to skip dessert
+        </p>
+        <div class="hero-actions">
+          <a href="#produk" class="btn btn-primary">Lihat Rasa Cookies</a>
+          <a href="#pesan" class="btn btn-secondary">Langsung Pesan</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="logo-showcase">
+          <div class="placeholder-logo">
+            <img src="logo.png" alt="Logo SiKochi" class="brand-logo" />
+          </div>
+        </div>
+        <p class="hero-card-caption">
+          100% homemade • Tanpa pengawet buatan • Cocok buat camilan &amp; hampers
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="produk" class="section products-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Varian Favorit</span>
+        <h2>Pilihan Cookies Spesial</h2>
+        <p>
+          Klik tombol <strong>Pilih Rasa</strong> untuk langsung mengisi nama cookies di form pemesanan.
+        </p>
+      </div>
+
+      <div class="products-grid">
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="og.jpg" alt="Classic Double Choco Cookies" />
+          </div>
+          <div class="product-body">
+            <h3>Classic Double Choco Cookies</h3>
+            <p>
+              Classic cookies dengan tambahan coklat batangan dan chocochips.
+            </p>
+            <button
+              type="button"
+              class="btn btn-select select-cookie-btn"
+              data-cookie="Classic Double Choco Cookies"
+            >
+              Pilih Rasa Ini
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="matcha.jpg" alt="Matcha White Cookies" />
+          </div>
+          <div class="product-body">
+            <h3>Matcha White Cookies</h3>
+            <p>
+              Aroma matcha yang earthy berpadu manis lembut white chocolate chips di setiap suapan.
+            </p>
+            <button
+              type="button"
+              class="btn btn-select select-cookie-btn"
+              data-cookie="Matcha White Cookies"
+            >
+              Pilih Rasa Ini
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="smore.jpg" alt="Smores Cookies" />
+          </div>
+          <div class="product-body">
+            <h3>Smores Cookies</h3>
+            <p>
+              Cookies dengan tambahan marshmallow yang lembut dan lumer. 
+            </p>
+            <button
+              type="button"
+              class="btn btn-select select-cookie-btn"
+              data-cookie="Smores Cookies"
+            >
+              Pilih Rasa Ini
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="pesan" class="section order-section">
+    <div class="container order-wrapper">
+      <div class="section-header">
+        <span class="badge">Order Form</span>
+        <h2>Pesan Cookies Kamu</h2>
+        <p>Isi data di bawah ini untuk membuat pesanan cookies.</p>
+      </div>
+
+      <form id="orderForm" class="order-form">
+        <div class="form-group">
+          <label for="customerName">Nama Pemesan</label>
+          <input
+            type="text"
+            id="customerName"
+            name="customerName"
+            placeholder="Contoh: Kanaya"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="cookieName">Nama Cookies</label>
+          <select id="cookieName" name="cookieName" required>
+            <option value="">-- Pilih nama cookies --</option>
+            <option value="Classic Double Choco Cookies">Classic Double Choco Cookies</option>
+            <option value="Matcha White Cookies">Matcha White Cookies</option>
+            <option value="Smores Cookies">Smores Cookies</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="cookieQty">Jumlah Cookies (pcs / box)</label>
+          <input
+            type="number"
+            id="cookieQty"
+            name="cookieQty"
+            min="1"
+            max="500"
+            value="1"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Kirim Pesanan
+        </button>
+      </form>
+
+      <div id="orderSummary" class="order-summary hidden" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p><span id="year"></span> SiKochi.</p>
+    </div>
+  </footer>
+
+  <script src="akhir.js"></script>
+</body>
+</html>
